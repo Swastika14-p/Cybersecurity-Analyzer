@@ -1,0 +1,96 @@
+{% extends "Base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="container hero-section">
+
+    <!-- HERO -->
+    <div class="text-center hero-content">
+        <h1 class="fw-bold glow-text animate-up">
+            CyberRisk Analyzer
+        </h1>
+
+        <p class="lead text-muted hero-subtitle animate-up delay-1">
+             Cybersecurity risk analysis helps in organizations
+            identify vulnerabilities, measure exposure, and strengthen
+            their security posture.
+        </p>
+
+        <a href="/assessment"
+           class="btn btn-primary btn-lg px-5 animate-up delay-2">
+            Begin Cyber Risk Assessment
+        </a>
+    </div>
+
+    <!-- FEATURE GRID -->
+    <div class="row feature-grid mt-5">
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-1">
+                <h5>Industry-Aware Analysis</h5>
+                <p>
+                    Risk evaluation tailored to your organization’s domain,
+                    infrastructure, and operational practices.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-2">
+                <h5>Human + Technical Factors</h5>
+                <p>
+                    Combines employee behavior, access control, data handling,
+                    and technical security controls.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-3">
+                <h5>Clear Risk Scoring</h5>
+                <p>
+                    Provides understandable risk levels and probability
+                    estimates without complex jargon.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SECOND ROW -->
+    <div class="row feature-grid mt-3">
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-1">
+                <h5>ML-Powered Decisions</h5>
+                <p>
+                    Uses machine learning models to analyze patterns
+                    and predict cybersecurity risks.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-2">
+                <h5>Fast & Lightweight</h5>
+                <p>
+                    Complete the assessment in minutes with instant,
+                    actionable insights.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="glass-card animate-fade delay-3">
+                <h5>Built for Learning</h5>
+                <p>
+                    Helps teams understand their current security
+                    posture and areas of improvement.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+{% endblock %}

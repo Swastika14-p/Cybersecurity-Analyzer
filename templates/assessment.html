@@ -1,0 +1,304 @@
+{% extends "Base.html" %}
+{% block title %}Cyber Risk Assessment{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+
+    <!-- HEADER -->
+    <div class="text-center mb-4 fade-in">
+        <h2 class="fw-bold text-gradient">Cybersecurity Risk Assessment</h2>
+        <p class="text-muted">
+            This assessment evaluates your organization’s cybersecurity posture across
+            technology, people, and operational processes. Your responses help estimate
+            potential cyber risk exposure.
+        </p>
+    </div>
+
+    <form id="riskForm">
+
+        <!-- ================= ORGANIZATION PROFILE ================= -->
+        <div class="card glass-card mb-3 fade-in-up delay-1">
+            <div class="card-header text-white fw-semibold bg-primary">
+                 Organization Profile
+            </div>
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        1. Which industry sector best describes your organization’s primary operations?
+                    </label>
+                    <p class="small text-muted">
+                        Certain industries face higher cyber threat frequency due to data sensitivity
+                        and regulatory requirements.
+                    </p>
+                    <select class="form-select" name="Industry" required>
+                        <option value="" disabled selected>Select industry</option>
+                        <option>Retail</option>
+                        <option>Finance</option>
+                        <option>Healthcare</option>
+                        <option>Education</option>
+                        <option>Technology</option>
+                        <option>Logistics</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        2. What is the approximate size of your organization?
+                    </label>
+                    <p class="small text-muted">
+                        Organization size often determines the level of cybersecurity resources
+                        and controls that can be implemented.
+                    </p>
+                    <select class="form-select" name="Company_Size" required>
+                        <option value="" disabled selected>Select organization size</option>
+                        <option>Small</option>
+                        <option>Medium</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        3. Which revenue tier best represents your organization?
+                    </label>
+                    <p class="small text-muted">
+                        Revenue levels can influence both attacker motivation and defensive capability.
+                    </p>
+                    <select class="form-select" name="Revenue_Tier" required>
+                        <option value="" disabled selected>Select revenue tier</option>
+                        <option>Low</option>
+                        <option>Mid</option>
+                        <option>High</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        4. How dependent is your organization on digital technologies for daily operations?
+                    </label>
+                    <p class="small text-muted">
+                        Greater digital dependency increases the operational impact of cyber incidents.
+                    </p>
+                    <select class="form-select" name="Tech_dependency" required>
+                        <option value="" disabled selected>Select dependency level</option>
+                        <option>Low</option>
+                        <option>Mid</option>
+                        <option>High</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= INFRASTRUCTURE & ACCESS ================= -->
+        <div class="card glass-card mb-3 fade-in-up delay-2">
+            <div class="card-header text-white fw-semibold bg-dark">
+                🖥️ Infrastructure & Access
+            </div>
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        5. To what extent does your organization use cloud-based services or infrastructure?
+                    </label>
+                    <p class="small text-muted">
+                        Cloud environments introduce shared responsibility and configuration risks.
+                    </p>
+                    <select class="form-select" name="cloud_usage" required>
+                        <option value="" disabled selected>Select cloud usage</option>
+                        <option>None</option>
+                        <option>Partial</option>
+                        <option>Full</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        6. What proportion of your workforce operates remotely or outside secured office networks?
+                    </label>
+                    <p class="small text-muted">
+                        Remote work environments increase exposure to unsecured networks and devices.
+                    </p>
+                    <select class="form-select" name="Remote_WorkRatio" required>
+                        <option value="" disabled selected>Select remote work level</option>
+                        <option>None</option>
+                        <option>Partial</option>
+                        <option>Full</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        7. Are employees required to use a Virtual Private Network (VPN) when accessing internal systems?
+                    </label>
+                    <select class="form-select" name="VPN_Usage" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        8. Are administrative or privileged accounts separated from standard user accounts?
+                    </label>
+                    <p class="small text-muted">
+                        Privilege separation reduces the risk of unauthorized system access.
+                    </p>
+                    <select class="form-select" name="Admin_Separate_Acc" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= IDENTITY & DATA SECURITY ================= -->
+        <div class="card glass-card mb-3 fade-in-up delay-3">
+            <div class="card-header text-white fw-semibold bg-secondary">
+                🔐 Identity & Data Security
+            </div>
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        9. To what extent has Multi-Factor Authentication (MFA) been implemented across systems?
+                    </label>
+                    <select class="form-select" name="MFA_Adoption" required>
+                        <option value="" disabled selected>Select MFA adoption level</option>
+                        <option>None</option>
+                        <option>Partial</option>
+                        <option>Full</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        10. How would you rate the strength of your organization’s password policies?
+                    </label>
+                    <select class="form-select" name="Password_Policy" required>
+                        <option value="" disabled selected>Select password policy strength</option>
+                        <option>Weak</option>
+                        <option>Medium</option>
+                        <option>Strong</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        11. How frequently is critical organizational data backed up?
+                    </label>
+                    <select class="form-select" name="Backup_Frequency" required>
+                        <option value="" disabled selected>Select backup frequency</option>
+                        <option>None</option>
+                        <option>Monthly</option>
+                        <option>Weekly</option>
+                        <option>Daily</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        12. Is sensitive organizational data encrypted while stored on systems or servers?
+                    </label>
+                    <select class="form-select" name="Encryption_at_Rest" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= HUMAN FACTOR ================= -->
+        <div class="card glass-card mb-3 fade-in-up delay-4">
+            <div class="card-header fw-semibold bg-warning">
+                👥 Human Factor
+            </div>
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        13. How frequently do employees receive cybersecurity awareness or training programs?
+                    </label>
+                    <select class="form-select" name="Employee_Training" required>
+                        <option value="" disabled selected>Select training frequency</option>
+                        <option>None</option>
+                        <option>Annual</option>
+                        <option>Regular</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        14. How aware are employees of phishing attacks and social engineering threats?
+                    </label>
+                    <select class="form-select" name="Phising_Awareness" required>
+                        <option value="" disabled selected>Select awareness level</option>
+                        <option>Low</option>
+                        <option>Mid</option>
+                        <option>High</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        15. Does your organization allow employees to use personal devices for work purposes (BYOD)?
+                    </label>
+                    <select class="form-select" name="BYOD_Policy" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ================= INCIDENT HISTORY ================= -->
+        <div class="card glass-card mb-4 fade-in-up delay-5">
+            <div class="card-header fw-semibold bg-danger text-white">
+                🚨 Incident History
+            </div>
+            <div class="card-body">
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        16. Has your organization previously experienced a cybersecurity breach or incident?
+                    </label>
+                    <select class="form-select" name="Previous_Breach" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">
+                        17. Is there a documented incident response or cyber crisis management plan in place?
+                    </label>
+                    <select class="form-select" name="Incident_Response_Plan" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SUBMIT -->
+        <div class="text-center mb-5">
+            <button type="submit" class="btn btn-primary btn-lg px-5 pulse">
+                🔍 Analyze My Cyber Risk
+            </button>
+        </div>
+
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='js/form.js') }}"></script>
+{% endblock %}

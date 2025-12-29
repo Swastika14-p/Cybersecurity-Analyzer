@@ -1,0 +1,130 @@
+/* ================= GENERAL ================= */
+body {
+    background: #121212;
+    color: #eee;
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    max-width: 900px;
+}
+
+/* ================= GLASS CARD ================= */
+.glass-card, .card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover, .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0;
+    font-size: 1.1rem;
+}
+
+/* ================= TEXT ================= */
+.text-muted { color: #ccc !important; }
+.form-label, .form-select { color: #eee; }
+
+/* ================= BUTTONS ================= */
+.btn-primary {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    border: none;
+}
+.btn-outline-primary {
+    color: #4e54c8;
+    border-color: #4e54c8;
+}
+
+/* ================= ANIMATIONS ================= */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.8s forwards;
+}
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+}
+
+.fade-in-up.delay-1 { animation-delay: 0.2s; }
+.fade-in-up.delay-2 { animation-delay: 0.4s; }
+.fade-in-up.delay-3 { animation-delay: 0.6s; }
+.fade-in-up.delay-4 { animation-delay: 0.8s; }
+.fade-in-up.delay-5 { animation-delay: 1s; }
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= FORM ELEMENTS ================= */
+.form-select {
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    color: #eee;
+}
+
+.form-select option {
+    background: #121212;
+    color: #eee;
+}
+
+/* ================= HERO TEXT ================= */
+.text-gradient {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ================= PULSE EFFECT ================= */
+.pulse {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+canvas {
+    max-height: 260px !important;
+}
+
+.card {
+    min-height: unset !important;
+}
+/* FORCE TEXT VISIBILITY */
+body {
+    color: #eaeaea !important;
+}
+
+p, li, span, small {
+    color: #dcdcdc !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff !important;
+}
+
+.card {
+    background: rgba(25, 25, 35, 0.9) !important;
+}
+
+.text-muted {
+    color: #b5b5b5 !important;
+}
